@@ -3,7 +3,7 @@
 ## Question
 Find the index of target in an array. Return -1 when it is not present.
 
-## Original submitted code
+## Python solution
 ```python
 def linearsearch(a,target):
     for i in range(len(a)):
