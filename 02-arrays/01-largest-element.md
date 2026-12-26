@@ -8,7 +8,7 @@
 
 Assume the first element is the largest. Visit every element. If the current element is larger than the stored largest value, update it.
 
-## My submitted code
+## Python solution
 
 ```python
 a = [10, 25, 7, 40, 15]
