@@ -1,22 +1,23 @@
-# Mathematics and Logical Foundations
+# Mathematics and Number Logic
 
-Mathematics supports algorithmic thinking. It helps turn a problem into arithmetic operations, conditions, formulas and efficient steps.
+Math problems build the reasoning used in DSA.
 
-## Learning sequence
+## Core ideas
+- n % 10 extracts the last digit.
+- n // 10 removes the last digit.
+- n % d == 0 checks divisibility by d.
+- A factor divides a number with remainder zero.
+- A prime has exactly two positive factors: 1 and itself.
 
-1. Number basics and arithmetic operators.
-2. Divisibility, factors and multiples.
-3. Digit extraction using modulo and floor division.
-4. Digit problems: count, sum, product, reverse, palindrome and Armstrong.
-5. Prime numbers, GCD, LCM and sieve.
-6. Modular arithmetic, powers and logarithms.
-7. Counting and basic combinatorics.
+## Solved digit problems
+- [Count digits](Problems/01-count-digits.md)
+- [Sum of digits](Problems/02-sum-digits.md)
+- [Multiply digits](Problems/03-product-of-digits.md)
+- [Reverse a number](Problems/04-reverse-number.md)
+- [Numeric palindrome](Problems/05-number-palindrome.md)
+- [Armstrong number](Problems/06-armstrong-number.md)
+- [Largest digit](Problems/07-largest-digit.md)
+- [Count even and odd digits](Problems/08-count-even-odd-digits.md)
 
-## Solved material
-
-- [Arithmetic and divisibility](arithmetic-and-divisibility.md)
-- [Number logic problems](number-logic-problems.md)
-
-Each problem includes the question, worked code, explanation, output and interview revision points.
-
-See the [complete DSA roadmap](../ROADMAP.md).
+## Next topics
+Factors and multiples → prime checking → primes in a range → GCD → LCM → Euclidean algorithm → sieve → modular arithmetic.
