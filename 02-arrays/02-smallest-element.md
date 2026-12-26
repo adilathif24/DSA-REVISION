@@ -4,9 +4,9 @@
 
 **Example:** `[10, 25, 7, 40, 15]` → `7`
 
-## My submitted attempt
+## First attempt
 
-The recorded attempt used Python's built-in `min(a)` and produced the correct result. The exact full snippet is not available in the current code record.
+The first attempt used Python's built-in `min(a)` and produced the correct result.
 
 ## Reference implementation — loop approach
 
