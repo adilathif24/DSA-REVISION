@@ -1,17 +1,19 @@
-# Problem 4 — Find the Largest Element
+# Problem 4: Find the Largest Element
 
-## Question
-Given an array, find the largest value without using max().
+**Question:** Find the largest value without using max().
 
-## Original submitted code
-```python
+**Input:** [10, 25, 7, 40, 15]  
+**Output:** 40
+
+## Python solution
+~~~python
 a = [10, 25, 7, 40, 15]
 largest=a[0]
 for i in range(len(a)):
     if(a[i]>largest):
         largest=a[i]
 print(largest)
-```
+~~~
 
 ## Explanation
 1. Assume the first element is the largest.
@@ -20,10 +22,6 @@ print(largest)
 4. Print the final stored value.
 
 ## Dry run
-Start largest = 10. Compare 10, 25, 7, 40, 15. The value updates to 25, then 40. Final answer: 40.
+Start largest = 10. It updates to 25, then to 40. Final answer: 40.
 
-## Complexity
-Time O(n), auxiliary space O(1).
-
-## Interview note
-This is a single-pass min/max tracking pattern.
+**Complexity:** O(n) time and O(1) auxiliary space.
