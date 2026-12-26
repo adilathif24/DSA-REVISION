@@ -3,7 +3,7 @@
 ## Question
 Count how many array elements are even and how many are odd.
 
-## Original submitted code
+## Python solution
 ```python
 a = [10, 25, 7, 40, 15, 22, 8]
 Even=0
