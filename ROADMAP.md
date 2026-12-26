@@ -1,114 +1,117 @@
 # DSA Learning Roadmap
 
-Follow the sequence from fundamentals to advanced interview patterns. Python is the primary language; Java parallels will be added as each topic is learned.
+This is the complete learning sequence from programming basics to advanced interview problem-solving. Python is the primary language; Java parallels are added as each topic is studied.
 
-## 0. Programming and problem-solving foundations
-- [x] Variables, data types, input/output
+## 0. Programming and logic foundations
+- [x] Variables, assignment, data types, input/output and type conversion
 - [x] Arithmetic, comparison, logical and assignment operators
-- [x] Conditions: even/odd, smallest of three, positive/negative/zero, leap year
-- [x] Loop fundamentals and tracing
-- [x] Functions, parameters, return values
-- [x] Python list fundamentals, indexing, traversal and updating
-- [ ] Nested loops and pattern printing
-- [ ] Dry runs, debugging and converting logic into code
-- [ ] Time and space complexity: O(1), O(log n), O(n), O(n log n), O(n²)
+- [x] Operator precedence and expression evaluation
+- [x] Conditions: even/odd, smallest/largest of three, positive/negative/zero
+- [x] Leap year logic
+- [x] for/while loops, range, counters, accumulators and dry runs
+- [x] Functions, parameters and return values
+- [x] Python list fundamentals: indexing, traversal, update and list methods
+- [ ] Nested loops and pattern logic — continue practice
+- [ ] Time and space complexity consolidation
+- [ ] Recursion fundamentals
 
 ## 1. Mathematics and number logic
-- [ ] Number system and arithmetic properties
-- [ ] Divisibility, factors and multiples
-- [ ] Count digits, sum digits, product of digits
-- [ ] Reverse number and numeric palindrome
-- [ ] Armstrong number, largest digit, even/odd digit count
-- [ ] Prime check, primes in a range, factors
-- [ ] GCD, LCM, Euclidean algorithm
+- [x] Sum of two numbers, swapping and simple interest
+- [x] Last digit, count digits, sum digits and product of digits
+- [x] Reverse a number and numeric palindrome
+- [x] Armstrong number and perfect number
+- [x] Largest digit; even/odd digit counting
+- [x] Prime check, factorial and Fibonacci
+- [x] GCD, LCM and Euclidean algorithm
+- [x] XOR properties, XOR swap and single non-repeating number
+- [x] Celsius ↔ Fahrenheit conversion
+- [ ] Factors, multiples and primes in a range
 - [ ] Sieve of Eratosthenes
-- [ ] Modular arithmetic, powers and basic logarithm intuition
+- [ ] Modular arithmetic and fast exponentiation
 
-## 2. Arrays and Python lists
+## 2. Pattern programming
+- [x] Solid square/rectangle
+- [x] Right triangle and inverted triangle
+- [x] Number triangles and repeated-row patterns
+- [x] Pyramid and inverted pyramid
+- [ ] Diamond, hollow square and hollow triangle
+- [ ] Mixed number/star patterns and nested-loop tracing
+
+## 3. Arrays and Python lists
 - [x] Indexing, first/last element, traversal and update
+- [x] List methods
 - [x] Largest and smallest element
 - [x] Second-largest distinct element
-- [x] Reverse array (extra-list and in-place two-pointer approaches)
-- [x] Sum of elements
-- [x] Linear search
-- [x] Count even and odd elements
-- [x] Move zeroes to the end (stable two-pointer)
+- [x] Reverse using extra list and in-place two pointers
+- [x] Sum, linear search and even/odd count
+- [x] Move zeroes to end while preserving order
 - [x] Remove duplicates from a sorted array
-- [x] Left rotate by one
-- [x] Right rotate by one
-- [ ] Left and right rotate by K (repeated shifting, then reversal method)
-- [ ] Second smallest, frequency counting and missing number
+- [x] Left rotate by one and right rotate by one
+- [x] Left rotate by K — repeated-shifting logic introduced
+- [ ] Finish rotation by K and learn reversal algorithm
+- [ ] Second-smallest distinct element and frequency counting
+- [ ] Missing number and non-repeating/repeating elements
 - [ ] Pair sum / Two Sum
-- [ ] Prefix sum and range-sum queries
-- [ ] Subarrays and maximum subarray sum (Kadane's algorithm)
-- [ ] Merge sorted arrays and interval basics
-
-## 3. Core problem-solving patterns
-- [ ] Two pointers: opposite ends, same direction, fast/slow pointers
+- [ ] Prefix sum, prefix XOR and range queries
+- [ ] Subarrays and Kadane's algorithm
+- [ ] Merge sorted arrays and intervals
+- [ ] Two pointers: opposite ends, same direction, fast/slow
 - [ ] Sliding window: fixed and variable size
-- [ ] Prefix sums and prefix XOR
-- [ ] Hashing / frequency maps
-- [ ] Binary search and binary-search-on-answer
-- [ ] Sorting: bubble, selection, insertion, merge and quick sort
-- [ ] Monotonic stack and monotonic queue
-- [ ] Merge intervals and Top K elements
 
-## 4. Strings
-- [ ] Traversal, reverse and palindrome
-- [ ] Character frequency and hashing
-- [ ] Anagrams and duplicate characters
+## 4. Strings and hashing
+- [x] String traversal and reverse
+- [x] Palindrome and anagram checks
+- [x] Character frequency using dictionary and Counter
+- [ ] First non-repeating character
+- [ ] Duplicate characters and word frequency
 - [ ] Substrings and sliding-window string problems
 - [ ] KMP, Z algorithm and Rabin–Karp
 
-## 5. Recursion and backtracking
-- [ ] Recursion basics, call stack and base cases
-- [ ] Recursion on arrays and strings
-- [ ] Subsequences and subsets
-- [ ] Permutations and combinations
-- [ ] Maze, N-Queens and other backtracking patterns
+## 5. Searching and sorting
+- [ ] Linear and binary search revision
+- [ ] Bubble, selection and insertion sort
+- [ ] Merge sort and quick sort
+- [ ] Binary search on answer
 
-## 6. Linked lists
+## 6. Recursion and backtracking
+- [ ] Base cases, call stack and recursion tracing
+- [ ] Recursion on arrays and strings
+- [ ] Subsequences, subsets, permutations and combinations
+- [ ] Maze and N-Queens
+
+## 7. Linked lists
 - [ ] Singly and doubly linked lists
 - [ ] Insert, delete, search and reverse
-- [ ] Middle node and cycle detection
-- [ ] Merge sorted lists and fast/slow pointer problems
+- [ ] Middle node, cycle detection and merge sorted lists
 
-## 7. Stacks and queues
+## 8. Stacks and queues
 - [ ] Stack and queue implementation
 - [ ] Valid parentheses and expression problems
 - [ ] Next greater/smaller element
-- [ ] Monotonic stack and queue applications
-- [ ] Deque and sliding-window maximum
+- [ ] Monotonic stack/queue and sliding-window maximum
 
-## 8. Trees and heaps
-- [ ] Binary tree traversals: DFS and BFS
+## 9. Trees and heaps
+- [ ] Binary tree DFS/BFS traversals
 - [ ] Height, depth, diameter and level order
 - [ ] Binary Search Tree operations
-- [ ] Heap / priority queue
-- [ ] Top K elements and kth largest/smallest
+- [ ] Heap, priority queue and Top K elements
 
-## 9. Graphs
-- [ ] Graph representation
-- [ ] BFS and DFS
-- [ ] Connected components and cycle detection
-- [ ] Topological sorting
+## 10. Graphs
+- [ ] Graph representation, BFS and DFS
+- [ ] Components, cycle detection and topological sort
 - [ ] Shortest paths: BFS, Dijkstra and Bellman–Ford
 - [ ] Minimum spanning tree: Prim and Kruskal
 - [ ] Disjoint Set Union (Union-Find)
 
-## 10. Dynamic programming
-- [ ] DP fundamentals, memoization and tabulation
-- [ ] Fibonacci and climbing stairs
-- [ ] 1D and 2D DP
-- [ ] Knapsack, coin change and subset sum
-- [ ] Longest common subsequence / substring
-- [ ] Longest increasing subsequence
-- [ ] Grid and interval DP
-
-## 11. Interview revision
-- [ ] Mixed topic-wise practice
+## 11. Dynamic programming and interview revision
+- [ ] Memoization, tabulation and state transitions
+- [ ] 1D/2D DP, knapsack, coin change and subsequence DP
+- [ ] Greedy algorithms
 - [ ] Brute-force → better → optimal comparisons
-- [ ] Complexity analysis and edge cases
-- [ ] Timed coding rounds and mock interviews
+- [ ] Edge cases, complexity analysis, timed practice and mock interviews
 
-**Current learning point:** Array rotation by K. Learn the repeated-shifting idea first, then the reversal-based optimal approach.
+## Current learning point
+
+Continue array rotation by K: repeated shifting → reversal method → right rotation by K. Then proceed to second-smallest, frequency counting and missing-number problems.
+
+**Roadmap rule:** mark a topic covered after learning its logic, code, dry run and practice—not merely because it has been listed.
