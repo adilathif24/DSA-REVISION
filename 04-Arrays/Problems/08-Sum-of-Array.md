@@ -3,7 +3,7 @@
 ## Question
 Calculate the sum of all elements using a loop.
 
-## Original submitted code
+## Python solution
 ```python
 a = [10, 20, 30, 40, 50]
 sum=0
