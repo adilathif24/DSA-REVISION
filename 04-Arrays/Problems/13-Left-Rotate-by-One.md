@@ -3,7 +3,7 @@
 ## Question
 Move the first element to the end and shift every other element one position left.
 
-## Original submitted code
+## Python solution
 ```python
 a = [10, 20, 30, 40, 50]
 shifting=a[0]
