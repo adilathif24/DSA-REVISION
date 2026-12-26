@@ -4,7 +4,7 @@
 
 **Example:** `[0, 1, 0, 3, 12]` → `[1, 3, 12, 0, 0]`.
 
-## My submitted code
+## Python solution
 
 ```python
 def moving_zeroes_at_end_with_following_same_sequence(a):
