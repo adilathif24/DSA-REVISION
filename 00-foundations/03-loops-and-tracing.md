@@ -40,14 +40,69 @@ print(count)
 
 **Complexity:** O(n) for printing/summing N values; O(d) for digit loops, where d is the number of digits. Auxiliary space O(1).
 
+## Pattern printing — solved examples
+
+### 4. Print a row of 5 stars
+**Output:** ***** 
+
+~~~python
+for col in range(5):
+    print("*", end="")
+print()
+~~~
+
+### 5. Print a 3 × 4 rectangle
+**Output:**
+~~~~text
+****
+****
+****
+~~~~
+
+~~~python
+for row in range(3):
+    for col in range(4):
+        print("*", end="")
+    print()
+~~~
+
+### 6. Print a right triangle
+**Output:**
+~~~~text
+*
+**
+***
+****
+~~~~
+
+~~~python
+for row in range(1, 5):
+    for col in range(row):
+        print("*", end="")
+    print()
+~~~
+
+### 7. Print an increasing number triangle
+**Output:**
+~~~~text
+1
+12
+123
+1234
+~~~~
+
+~~~python
+for row in range(1, 5):
+    for col in range(1, row + 1):
+        print(col, end="")
+    print()
+~~~
+
 ## Common mistakes
 - Off-by-one errors in range endpoints.
 - Infinite while loops when the condition variable is never updated.
 - Updating an accumulator in the wrong place.
 - Forgetting special cases such as input zero.
 
-## Pattern-thinking practice
-1. Print a row of 5 stars.
-2. Print a 3 × 4 rectangle of stars.
-3. Print a right triangle of stars.
-4. Print numbers 1 through row number in each row.
+## Complexity
+The nested-loop patterns above take O(r × c) time for a rectangle, or O(n²) time for a triangle with n rows. Auxiliary space is O(1).
