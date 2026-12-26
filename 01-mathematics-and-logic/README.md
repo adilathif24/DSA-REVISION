@@ -1,20 +1,22 @@
 # Mathematics and Logical Foundations
 
-Mathematics supports algorithmic thinking: it helps turn a problem into arithmetic operations, conditions, formulas, and efficient steps.
+Mathematics supports algorithmic thinking. It helps turn a problem into arithmetic operations, conditions, formulas and efficient steps.
 
 ## Learning sequence
 
-1. Number basics, arithmetic operators, divisibility, factors, and multiples.
-2. Digit-based problems: count digits, sum digits, reverse a number, and palindrome number.
-3. Prime numbers, GCD, LCM, and sieve.
-4. Modular arithmetic, powers, and logarithms.
-5. Counting and basic combinatorics.
-6. Mathematical optimisation patterns.
+1. Number basics and arithmetic operators.
+2. Divisibility, factors and multiples.
+3. Digit extraction using modulo and floor division.
+4. Digit problems: count, sum, product, reverse, palindrome and Armstrong.
+5. Prime numbers, GCD, LCM and sieve.
+6. Modular arithmetic, powers and logarithms.
+7. Counting and basic combinatorics.
 
-## Practice material
+## Solved material
 
 - [Arithmetic and divisibility](arithmetic-and-divisibility.md)
+- [Number logic problems](number-logic-problems.md)
 
-Additional problem files will be added as each concept is taught and practised.
+Each problem includes the question, worked code, explanation, output and interview revision points.
 
 See the [complete DSA roadmap](../ROADMAP.md).
