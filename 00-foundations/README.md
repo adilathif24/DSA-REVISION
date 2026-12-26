@@ -11,6 +11,12 @@ Start here before DSA: learn problem reading, tracing, conditions, loops, functi
 6. Lists, indexing, traversal and mutation
 7. Dry runs, debugging and complexity analysis
 
+## Lessons
+- [Loops and tracing](03-loops-and-tracing.md)
+- [Functions and complexity](04-functions-and-complexity.md)
+- [Python list methods](05-python-list-methods.md)
+- [Conditional logic practice](02-conditional-logic-practice.md)
+
 ## Solved conditional problems
 - [Even or odd](Problems/01-even-or-odd.md)
 - [Smallest of three numbers](Problems/02-smallest-of-three.md)
