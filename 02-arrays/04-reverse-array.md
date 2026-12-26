@@ -4,7 +4,7 @@
 
 **Example:** `[10, 20, 30, 40, 50]` → `[50, 40, 30, 20, 10]`
 
-## My submitted code — extra list
+## Python solution — extra list
 
 ```python
 a = [10, 20, 30, 40, 50]
@@ -14,7 +14,7 @@ for i in range(len(a)-1,-1,-1):
 print(rev)
 ```
 
-## My submitted code — two pointers, in place
+## Python solution — two pointers, in place
 
 ```python
 def reversearray(a):
