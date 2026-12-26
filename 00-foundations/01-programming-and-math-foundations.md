@@ -1,21 +1,21 @@
-# Programming, Mathematics & Logic Foundations
+# Programming, Mathematics and Logic Foundations
 
-## Programming checklist
-- Variables, data types, input and output
-- Expressions, arithmetic, comparison and Boolean operators
-- if / elif / else
-- for and while loops
-- Functions, parameters and return values
-- Lists, indexing, traversal and mutation
+## Programming concepts
+- Variables store values.
+- Data types describe values such as integers, floats, strings and booleans.
+- Operators perform arithmetic, comparisons and logical combinations.
+- Conditions choose a path.
+- Loops repeat steps.
+- Functions group reusable logic.
+- Lists store ordered collections of values.
 
-## Mathematics for DSA
-- Arithmetic and integer division
-- Remainder and divisibility
-- Factors and multiples
+## Mathematics used in DSA
+- Integer division and remainder
+- Divisibility, factors and multiples
 - Prime numbers
 - GCD and LCM
-- Digit extraction, digit count and digit sum
-- Powers, square roots and logarithm intuition
+- Digit extraction and number reversal
+- Powers and basic logarithm intuition
 
 ## Problem-solving workflow
 1. Understand the question and constraints.
@@ -26,5 +26,3 @@
 6. Dry-run every iteration.
 7. Test normal, boundary and empty/small inputs.
 8. Analyze time and auxiliary space.
-
-This is a learning checklist, not a substitute for my submitted code.
