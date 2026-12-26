@@ -4,7 +4,7 @@
 
 **Example:** `[10, 25, 7, 40, 15, 22, 8]` → Even: `4`, Odd: `3`.
 
-## My submitted code
+## Python solution
 
 ```python
 a = [10, 25, 7, 40, 15, 22, 8]
