@@ -9,8 +9,9 @@ A structured, code-first learning repository covering **programming foundations,
 4. [Arrays](04-Arrays/README.md)
 5. [Strings and hashing](05-Strings/README.md)
 6. [Mixed practice with answers](06-Practice/README.md)
-7. [Complete learning roadmap](ROADMAP.md)
-8. [Learning guidelines](LEARNING-GUIDELINES.md)
+7. [Study status — covered lessons and current revision](STUDY-STATUS.md)
+8. [Complete learning roadmap](ROADMAP.md)
+9. [Learning guidelines](LEARNING-GUIDELINES.md)
 
 ## Repository map
 
