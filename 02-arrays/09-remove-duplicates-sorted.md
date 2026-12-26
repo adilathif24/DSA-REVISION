@@ -4,7 +4,7 @@
 
 **Example:** `[1, 1, 2, 2, 3, 4, 4, 5]` → `[1, 2, 3, 4, 5]`.
 
-## My first submitted approach
+## Approach 1 — extra list
 
 ```python
 a = [1, 1, 2, 2, 3, 4, 4, 5]
@@ -17,7 +17,7 @@ print(removedup)
 
 This builds a new list. The membership test scans the result list, so worst-case time can be O(n²); extra space is O(n).
 
-## My submitted code — two pointers, in place
+## Python solution — two pointers, in place
 
 ```python
 def removing_dup_without_using_any_method_variables(a):
