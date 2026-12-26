@@ -1,42 +1,30 @@
 # DSA Revision
 
-A practical, structured DSA learning repository — from programming basics, mathematics and logic building to advanced coding-interview topics.
+A structured, interview-focused journey from programming fundamentals to advanced Data Structures and Algorithms.
 
-**Language:** Python first, Java parallels as we learn them.
+**Primary language:** Python  
+**Parallel language:** Java (added alongside topics as we study them)
 
-## Start here
+## Start learning
 
-1. Read the [learning roadmap](ROADMAP.md).
-2. Study [programming fundamentals](00-programming-fundamentals/README.md).
-3. Revise [mathematics and logic](01-mathematics-and-logic/README.md).
-4. Practise [arrays and Python lists](02-arrays/README.md).
+1. [Programming foundations](00-foundations/README.md)
+2. [Mathematics and number logic](01-mathematics-and-logic/README.md)
+3. [Arrays and Python lists](04-Arrays/README.md)
+4. [Complete learning roadmap](ROADMAP.md)
 
 ## Repository structure
 
-| Folder / file | Topics |
+| Section | What it covers |
 |---|---|
-| [00-programming-fundamentals](00-programming-fundamentals/README.md) | Python basics, conditions, loops, functions, dry runs and complexity |
-| [01-mathematics-and-logic](01-mathematics-and-logic/README.md) | Arithmetic, divisibility, number logic and mathematical problem solving |
-| [02-arrays](02-arrays/README.md) | List fundamentals and one-file-per-problem array practice |
-| Upcoming sections | Strings, searching and sorting, problem-solving patterns, recursion, linked lists, stacks, queues, trees, graphs and dynamic programming |
+| [00-foundations](00-foundations/README.md) | Programming basics, problem-solving, conditions, loops, functions and complexity |
+| [01-mathematics-and-logic](01-mathematics-and-logic/README.md) | Arithmetic, divisibility, digit problems, primes, factors, GCD and LCM |
+| [04-Arrays](04-Arrays/README.md) | Array fundamentals and individual solved problems |
+| [ROADMAP.md](ROADMAP.md) | Full beginner-to-advanced DSA sequence |
 
-Some advanced folders will be added as those topics are reached.
+Each problem has its own file with the question, input/output example, concept, step-by-step logic, Python solution, dry run, complexity and important edge cases. Practice sections include worked solutions, not just question titles.
 
-## Format of each problem
+## How to study
 
-Every problem should have:
-- Clear question, input, output and example
-- Concept and step-by-step logic
-- Working Python code
-- Dry run with intermediate values
-- Time and auxiliary-space complexity
-- Edge cases
-- Interview explanation and follow-up questions
+Understand the question → work through a small example → write the logic → code it → dry-run it → test edge cases → explain the complexity → practise the interview explanation.
 
-Where a problem has multiple useful approaches, compare them and explain when each is suitable. Every practice set should contain worked answers, not only questions.
-
-## Learning method
-
-Understand the logic first, trace the example manually, write the code, test edge cases, and explain the solution as if answering an interviewer. Start with a straightforward approach and then improve it.
-
-The roadmap is updated as each topic is covered. New lessons and problems are added here as we continue.
+Solutions begin with clear, beginner-friendly reasoning. Better approaches and Java parallels are added as those concepts are learned.
