@@ -1,3 +1,7 @@
+
+
+**[Open direct links to all existing problem files](PROBLEM-INDEX.md)**
+
 # DSA Learning Roadmap
 
 A step-by-step path from programming basics to advanced interview problem-solving. Python is the primary language; Java parallels are added as each topic is learned.
