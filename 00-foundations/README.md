@@ -1,12 +1,20 @@
-# Foundations
+# Programming Foundations
 
-This section covers the skills needed before and throughout DSA: programming basics, mathematics, conditional reasoning, loops, and logical problem decomposition.
+Start here before DSA: learn problem reading, tracing, conditions, loops, functions and complexity.
 
-## Covered
-- Even or odd
-- Smallest of three numbers
-- Positive, negative, or zero
-- Leap year
-- Python list fundamentals and common list methods (see the arrays section)
+## Topics
+1. Variables, data types, input/output and type conversion
+2. Arithmetic, comparison, logical and assignment operators
+3. if / elif / else and nested conditions
+4. for / while loops, range and loop tracing
+5. Functions, parameters, return values and scope
+6. Lists, indexing, traversal and mutation
+7. Dry runs, debugging and complexity analysis
 
-The exact original code for older conditional exercises is not currently available in this repository setup. Only the topics and logic are documented; original attempts will be added from my submissions.
+## Solved conditional problems
+- [Even or odd](Problems/01-even-or-odd.md)
+- [Smallest of three numbers](Problems/02-smallest-of-three.md)
+- [Positive, negative or zero](Problems/03-positive-negative-zero.md)
+- [Leap year](Problems/04-leap-year.md)
+
+Understand input/output → solve a small example → write steps → code → dry-run → test edge cases → analyze complexity.
