@@ -118,3 +118,13 @@ Use this index alongside the [roadmap](ROADMAP.md). Each link opens an existing 
 - [Anagram](05-Strings/03-anagram.md)
 - [Reverse string](05-Strings/01-reverse-string.md)
 - [Character frequency](05-Strings/04-character-frequency.md)
+
+## Additional logic and maths revision
+
+- [leap year](01-mathematics-and-logic/Problems/23-leap-year.md)
+- [missing number](01-mathematics-and-logic/Problems/24-missing-number.md)
+- [swap without temp](01-mathematics-and-logic/Problems/25-swap-without-temp.md)
+- [operator precedence](01-mathematics-and-logic/Problems/26-operator-precedence.md)
+- [prime in range](01-mathematics-and-logic/Problems/27-prime-in-range.md)
+- [fibonacci nth](01-mathematics-and-logic/Problems/28-fibonacci-nth.md)
+- [simple interest](01-mathematics-and-logic/Problems/29-simple-interest.md)
