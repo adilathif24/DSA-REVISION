@@ -1,6 +1,6 @@
 # Arrays and Python Lists
 
-This section covers array fundamentals and individual solved problems. Each problem has its own file with examples, Python code, explanation, dry run and complexity.
+This section builds array problem-solving from indexing and traversal to two-pointer patterns and rotations. Each problem has a separate file with runnable Python code and an explanation.
 
 ## Concepts
 - Indexing, negative indexing and length
@@ -10,7 +10,7 @@ This section covers array fundamentals and individual solved problems. Each prob
 - Two-pointer introduction and stable movement
 - Time and auxiliary-space complexity
 
-## Problems
+## Problems learned so far
 1. [First/last element and indexing](Problems/01-First-Last-and-Indexing.md)
 2. [Traverse an array](Problems/02-Traverse-Array.md)
 3. [Update an element](Problems/03-Update-Element.md)
@@ -27,5 +27,12 @@ This section covers array fundamentals and individual solved problems. Each prob
 14. [Right rotate by one](Problems/14-Right-Rotate-by-One.md)
 15. [Left rotate by K](Problems/15-Left-Rotate-by-K.md)
 
+## Next array problems
+- [Second-smallest distinct element](Problems/16-Second-Smallest-Distinct.md)
+- [Frequency of each element](Problems/17-Element-Frequency.md)
+- [Missing number](Problems/18-Missing-Number.md)
+- [Pair sum / Two Sum](Problems/19-Pair-Sum.md)
+- [Right rotate by K](Problems/20-Right-Rotate-by-K.md)
+
 ## Current learning point
-Left rotation by K: understand repeated shifting and dry-run each iteration. Next learn the reversal algorithm and right rotation by K.
+Complete left rotation by K: repeated shifting → reversal algorithm → right rotation by K. Then continue with second-smallest, frequency counting and missing-number problems.
