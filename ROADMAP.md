@@ -131,3 +131,55 @@ A step-by-step path from programming basics to advanced interview problem-solvin
 Continue **array rotation by K**: understand repeated shifting, then learn the reversal algorithm and right rotation by K. After that, continue with second-smallest, frequency counting and missing-number problems.
 
 A topic is considered covered after its logic, code, dry run, edge cases and practice variations have been learned—not simply because it appears in this roadmap.
+
+## Master problem-bank requirements
+
+For each major topic, build a minimum of 7 easy, 7 medium and 7 hard coding problems, plus 7 interview questions with answers and code where applicable. This is a target, not a claim of completion. Add related practice variations and cover subtopics before marking a topic complete.
+
+Each problem gets its own file with problem statement, input/output, approach, complete runnable Python code, explanation, dry run, time/space complexity, edge cases and follow-up questions. Include brute force and optimal approaches where meaningful. Preserve existing attempts and add corrections separately. Avoid artificial difficulty labels: use advanced variants or cross-topic problems where a topic has few standalone hard problems.
+
+### Coverage checklist
+
+- [ ] 01 Programming fundamentals — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 02 Operators and precedence — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 03 Conditions and logic — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 04 Loops and number mathematics — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 05 Pattern programming — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 06 Time and space complexity — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 07 Bit manipulation and XOR — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 08 Arrays fundamentals — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 09 Array manipulation and rotation — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 10 Hashing and frequency — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 11 Strings — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 12 Two pointers — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 13 Sliding window — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 14 Prefix sums and XOR — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 15 Kadane and subarrays — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 16 Matrices — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 17 Linear and binary search — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 18 Sorting — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 19 Recursion — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 20 Backtracking — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 21 Linked lists — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 22 Stacks — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 23 Queues and deque — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 24 Fast and slow pointers — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 25 Monotonic stack and queue — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 26 Binary trees — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 27 Binary search trees — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 28 Heap and priority queue — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 29 Top K elements — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 30 Trie — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 31 Graphs BFS and DFS — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 32 Topological sorting — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 33 Shortest paths — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 34 Disjoint set union — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 35 Prim and Kruskal — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 36 Greedy algorithms — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 37 Merge intervals — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 38 Dynamic programming — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 39 Advanced string algorithms — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 40 Range queries — 7 easy / 7 medium / 7 hard / 7 interview
+- [ ] 41 Mixed interview problems — 7 easy / 7 medium / 7 hard / 7 interview
+
+Track the problem bank separately from topics already studied; a topic is not complete merely because it is listed.
