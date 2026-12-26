@@ -1,37 +1,28 @@
-# DSA Revision — Python
+# DSA Revision & Problem-Solving Journey
 
-This repository contains the DSA topics studied so far, using **my own submitted code**.
+A structured record of my learning journey from programming foundations, mathematics and logical thinking to placement-level Data Structures and Algorithms.
 
-## Learning rules
-- Keep my original code as submitted.
-- Do not replace my attempt with an assistant-written solution.
-- If an improvement is needed, explain it separately without overwriting my original attempt.
-- Add new topics as we learn them.
+## Learning principles
+- Preserve my original submitted code exactly.
+- Never replace my attempt with an assistant-written solution.
+- Explain corrections and improved approaches separately.
+- Keep one problem per file wherever practical.
+- Learn the logic, dry-run examples, test edge cases, and analyze time and auxiliary space.
+- Add each new topic to this repository as it is learned.
 
-## Progress
+## Learning progress
+See [ROADMAP.md](ROADMAP.md) for the full syllabus and progress tracker.
 
-### Python and array/list foundations
-- List indexing and accessing first/last elements
-- Finding the last index: `len(a) - 1`
-- Traversing a list using a loop
-- Updating an element by index
-- List methods studied: `append()`, `insert()`, `extend()`, `remove()`, `pop()`, `clear()`, `index()`, `count()`, `sort()`, `reverse()`, `copy()`
+## Repository structure
+- `00-foundations/` — programming basics, maths, conditionals, loops and logic-building.
+- `01-arrays/` — array/list fundamentals and individually documented problems.
+- `02-two-pointers/` — two-pointer patterns and upcoming practice.
+- Future sections will cover strings, searching, sorting, recursion, linked lists, stacks, queues, trees, heaps, graphs and dynamic programming.
 
-### Array problems practiced
-1. Find the largest element
-2. Find the smallest element
-3. Find the second-largest distinct element
-4. Reverse an array/list
-5. Find the sum of array elements
-6. Linear search
-7. Count even and odd elements
-8. Move all zeroes to the end while preserving order
-9. Remove duplicates from a sorted array
-10. Left rotate by one
-11. Right rotate by one
+## Problem-file format
+Each problem file records the question, my original attempt, explanation, sample output, complexity, and review notes. If an old exact submission is unavailable, the file says so rather than inventing code.
 
-### Currently learning
-- Left rotate by K positions — logic and implementation are still in progress. Add the submitted solution after it is practiced.
-
-## Files
-- `01-array-problems.py` — original submitted Python attempts for the problems above.
+## Status
+- [x] Covered and reviewed
+- [~] Learning / practice pending
+- [ ] Planned
