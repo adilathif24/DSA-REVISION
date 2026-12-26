@@ -1,29 +1,40 @@
-# Problem 6 — Second Largest Distinct Element
+# Problem 6: Second Largest Distinct Element
 
-## Question
-Find the second-largest distinct value in an array.
+**Question:** Find the second-largest distinct value in an array.
 
-## Original submitted code
-```python
+**Input:** [10, 25, 7, 40, 15]  
+**Output:** 25
+
+## Approach 1: Sorting and set
+~~~python
 a = [10, 25, 7, 40, 15]
 sortedlist=sorted(set(a))
 print(sortedlist)
 print(sortedlist[-2])
-```
+~~~
 
-## Output
-```text
-[7, 10, 15, 25, 40]
-25
-```
+## Approach 2: One-pass tracking
+~~~python
+a = [10, 25, 7, 40, 15]
+largest = float("-inf")
+second_largest = float("-inf")
+
+for value in a:
+    if value > largest:
+        second_largest = largest
+        largest = value
+    elif value > second_largest and value != largest:
+        second_largest = value
+
+if second_largest == float("-inf"):
+    print("No second-largest distinct value")
+else:
+    print(second_largest)
+~~~
 
 ## Explanation
-- set(a) removes duplicates.
-- sorted(...) arranges the distinct values.
-- Index -2 selects the second-last value.
+The sorting approach removes duplicates and sorts the values, then selects the second-last value. The one-pass approach keeps the largest and second-largest distinct values while scanning once.
 
-## Feedback
-This is a valid approach when built-ins are allowed. It does not meet a no-sorting/no-set constraint. The optimal interview pattern is a single pass tracking the largest and second-largest distinct values; that alternative must be documented separately and not substituted for the original code.
+**Complexity:** Sorting approach O(n log n) time. One-pass approach O(n) time and O(1) auxiliary space.
 
-## Complexity
-Sorting approach: O(n log n) time; additional space depends on the set/sort implementation and input.
+**Edge cases:** Empty list, one distinct value, repeated maximum, negative values.
