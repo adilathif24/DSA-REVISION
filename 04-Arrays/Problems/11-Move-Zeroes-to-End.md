@@ -3,7 +3,7 @@
 ## Question
 Move all zeroes to the end while keeping the relative order of non-zero elements unchanged.
 
-## Original submitted code
+## Python solution
 ```python
 def moving_zeroes_at_end_with_following_same_sequence(a):
     start=0
