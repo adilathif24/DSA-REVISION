@@ -10,6 +10,7 @@ for row in range(1, n + 1):
         print("*", end="")
     print()
 ```
+
 Output:
 ```text
    *
@@ -29,7 +30,24 @@ for row in range(n, 0, -1):
     print()
 ```
 
-For row r: spaces = n-r; stars = 2r-1. Time O(n²), extra space O(1).
+## Practice with solution — diamond
+```python
+n = 4
+for row in range(1, n + 1):
+    print(" " * (n - row) + "*" * (2 * row - 1))
+for row in range(n - 1, 0, -1):
+    print(" " * (n - row) + "*" * (2 * row - 1))
+```
 
-## Practice
-Combine a pyramid and inverted pyramid to make a diamond, avoiding a duplicate middle row.
+Output:
+```text
+   *
+  ***
+ *****
+*******
+ *****
+  ***
+   *
+```
+
+For row r: spaces = n-r; stars = 2r-1. The second loop starts at n-1 to avoid printing the middle row twice. Time O(n²); output storage aside, extra space O(n).
