@@ -11,12 +11,13 @@ A structured, interview-focused journey from programming fundamentals to advance
 2. [Mathematics and number logic](01-mathematics-and-logic/README.md)
 3. [Arrays and Python lists](04-Arrays/README.md)
 4. [Complete learning roadmap](ROADMAP.md)
+5. [Learning guidelines](LEARNING-GUIDELINES.md)
 
 ## Repository structure
 
 | Section | What it covers |
 |---|---|
-| [00-foundations](00-foundations/README.md) | Programming basics, problem-solving, conditions, loops, functions and complexity |
+| [00-foundations](00-foundations/README.md) | Programming basics, conditions, loops, functions, list methods and complexity |
 | [01-mathematics-and-logic](01-mathematics-and-logic/README.md) | Arithmetic, divisibility, digit problems, primes, factors, GCD and LCM |
 | [04-Arrays](04-Arrays/README.md) | Array fundamentals and individual solved problems |
 | [ROADMAP.md](ROADMAP.md) | Full beginner-to-advanced DSA sequence |
