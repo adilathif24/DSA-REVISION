@@ -6,7 +6,7 @@
 
 ## Learning status
 
-This is the current topic being learned. The repeated-shift approach below is a teaching reference, not a submitted personal solution.
+The repeated-shift approach below demonstrates the basic logic.
 
 ## Understand the logic first
 
