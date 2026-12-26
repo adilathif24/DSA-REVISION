@@ -3,7 +3,6 @@
 Use the same clear structure for every lesson and problem.
 
 ## Lesson format
-
 1. Definition in clear English.
 2. Simple Hinglish explanation.
 3. Why, where and when the concept is used.
@@ -17,13 +16,11 @@ Use the same clear structure for every lesson and problem.
 11. Python first; add Java when that topic is covered.
 
 ## Problem-file format
-
-Keep one problem per file using a numbered filename. Include the question, example, logic, complete code, dry run, complexity, edge cases and interview Q&A.
+Keep one problem per file using a numbered filename. Include the question, example, logic, complete code, dry run, complexity, edge cases and interview Q&A. Practice questions must include worked answers; do not leave question-only lists.
 
 ## Code quality
-
-- Keep working code and explanations together.
-- Explain corrections and improvements clearly.
-- Do not leave practice ladders as question-only lists; include worked answers.
+- Keep a submitted attempt unchanged when it is available.
+- Explain bugs, corrections and optimized approaches separately from that attempt.
+- If an earlier attempt is not available, include a complete runnable reference solution rather than an empty placeholder.
 - Keep examples simple, readable and runnable.
-- Update the roadmap whenever a topic is covered or a new topic is added.
+- Update the roadmap and topic index as new lessons are completed.
