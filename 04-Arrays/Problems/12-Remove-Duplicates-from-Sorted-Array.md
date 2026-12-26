@@ -3,7 +3,7 @@
 ## Question
 Remove duplicates from a sorted array so each distinct value appears once.
 
-## Original submitted attempt — extra list
+## Approach 1: Extra list
 ```python
 a = [1, 1, 2, 2, 3, 4, 4, 5]
 removedup=[]
@@ -16,7 +16,7 @@ print(removedup)
 ## Explanation of first attempt
 It appends a value only if it is not already in removedup. This is easy to understand, but membership checking in a list can take O(n), making the total worst-case time O(n²). It also uses O(n) extra space.
 
-## Original submitted code — two pointers / in-place
+## Approach 2: Two pointers (in-place)
 ```python
 def removing_dup_without_using_any_method_variables(a):
     start=0
