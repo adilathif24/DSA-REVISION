@@ -3,7 +3,7 @@
 ## Question
 Reverse an array. Two approaches were submitted.
 
-## Original submitted code — extra list
+## Approach 1: Extra list
 ```python
 a = [10, 20, 30, 40, 50]
 rev=[]
@@ -12,7 +12,7 @@ for i in range(len(a)-1,-1,-1):
 print(rev)
 ```
 
-## Original submitted code — two pointers / in-place
+## Approach 2: Two pointers (in-place)
 ```python
 def reversearray(a):
     left=0
