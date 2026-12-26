@@ -18,15 +18,7 @@ A practical, structured DSA learning repository — from programming basics, mat
 | [00-programming-fundamentals](00-programming-fundamentals/README.md) | Python basics, conditions, loops, functions, dry runs and complexity |
 | [01-mathematics-and-logic](01-mathematics-and-logic/README.md) | Arithmetic, divisibility, number logic and mathematical problem solving |
 | [02-arrays](02-arrays/README.md) | List fundamentals and one-file-per-problem array practice |
-| [03-strings](03-strings/README.md) | String fundamentals and patterns |
-| [04-searching-sorting](04-searching-sorting/README.md) | Searching and sorting algorithms |
-| [05-problem-solving-patterns](05-problem-solving-patterns/README.md) | Two pointers, sliding window, prefix sums and more |
-| [06-recursion-backtracking](06-recursion-backtracking/README.md) | Recursion and backtracking |
-| [07-linked-lists](07-linked-lists/README.md) | Linked-list operations and problems |
-| [08-stacks-queues](08-stacks-queues/README.md) | Stacks, queues and monotonic structures |
-| [09-trees-heaps](09-trees-heaps/README.md) | Trees, BSTs and heaps |
-| [10-graphs](10-graphs/README.md) | Graph traversal and graph algorithms |
-| [11-dynamic-programming](11-dynamic-programming/README.md) | Dynamic programming patterns |
+| Upcoming sections | Strings, searching and sorting, problem-solving patterns, recursion, linked lists, stacks, queues, trees, graphs and dynamic programming |
 
 Some advanced folders will be added as those topics are reached.
 
@@ -41,7 +33,7 @@ Every problem should have:
 - Edge cases
 - Interview explanation and follow-up questions
 
-Where a problem has multiple useful approaches, compare them and explain when each is suitable. Practice sets should include answers, not just unanswered question lists.
+Where a problem has multiple useful approaches, compare them and explain when each is suitable. Every practice set should contain worked answers, not only questions.
 
 ## Learning method
 
