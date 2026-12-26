@@ -48,3 +48,10 @@ python path/to/problem.py
 ```
 
 Python is the primary language. Java equivalents will be added alongside topics as they are studied.
+
+
+## Direct problem links
+
+- [Problem index — open individual solved problems](PROBLEM-INDEX.md)
+- [Zero-to-advanced roadmap](ROADMAP.md)
+
