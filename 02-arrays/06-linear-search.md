@@ -4,7 +4,7 @@
 
 **Example:** List `[10, 25, 7, 40, 15]`, target `40` → index `3`.
 
-## My submitted code
+## Python solution
 
 ```python
 def linearsearch(a,target):
