@@ -1,34 +1,29 @@
-# Learning & Code-Preservation Guidelines
+# Learning Guidelines
 
-## Standard lesson format
-Every topic should include:
+Use the same clear structure for every lesson and problem.
+
+## Lesson format
+
 1. Definition in clear English.
 2. Simple Hinglish explanation.
-3. Why, where, and when the concept is used.
+3. Why, where and when the concept is used.
 4. Syntax or core pattern.
-5. Worked input/output example.
+5. Worked example with input and output.
 6. Step-by-step dry run.
-7. Brute-force, better, and optimal approaches where applicable.
+7. Brute-force, better and optimal approaches where useful.
 8. Time and auxiliary-space complexity.
 9. Edge cases.
 10. Interview-ready explanation and follow-up questions.
-11. Python first; Java parallel when covered.
+11. Python first; add Java when that topic is covered.
 
-## Original-code policy
-- Keep my submitted code exactly as submitted in a section named **My submitted code**.
-- Do not silently fix, reformat, or replace my attempt.
-- Put bugs, style suggestions, restrictions, and improved approaches in a separate **Review / improvement notes** section.
-- If the exact submitted code is unavailable, say so. Never invent an attempt and attribute it to me.
-- Any assistant-created teaching code must be labelled **Reference example — not my submitted code**.
+## Problem-file format
 
-## One problem per file
-Use `NN-short-problem-name.md`. Each file should contain the problem, examples, concept, approach, submitted code (if available), review notes, dry run, complexity, edge cases, and interview follow-ups.
+Keep one problem per file using a numbered filename. Include the question, example, logic, complete code, dry run, complexity, edge cases and interview Q&A.
 
-## Progress labels
-- Not started — planned only.
-- Learning — currently being explained or practised.
-- Practised — attempted by the learner.
-- Revision needed — studied earlier but needs another pass.
-- Completed — understood and independently practised.
+## Code quality
 
-Never mark future roadmap topics complete just because they are listed.
+- Keep working code and explanations together.
+- Explain corrections and improvements clearly.
+- Do not leave practice ladders as question-only lists; include worked answers.
+- Keep examples simple, readable and runnable.
+- Update the roadmap whenever a topic is covered or a new topic is added.
