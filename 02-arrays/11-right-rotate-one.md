@@ -4,7 +4,7 @@
 
 **Example:** `[10, 20, 30, 40, 50]` → `[50, 10, 20, 30, 40]`.
 
-## My submitted code
+## Python solution
 
 ```python
 a = [10, 20, 30, 40, 50]
